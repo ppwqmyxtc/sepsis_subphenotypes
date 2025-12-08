@@ -1,2 +1,2 @@
 # sepsis_subphenotypes
-Subphenotyping sepsis based on organ interaction trajectory using a deep temporal graph clustering model
+This repository contains the core implementation of the deep temporal graph clustering framework developed for our study, “Subphenotyping sepsis based on organ interaction trajectory using a deep temporal graph clustering model: a retrospective cohort study” (https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(25)00625-X/fulltext). The current release provides a simplified version of the code, and a fully detailed implementation will be organized and released in the near future.
